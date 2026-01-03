@@ -18,5 +18,5 @@ Application permettant de gérer les commandes d'un café avec une interface int
 
 1. **Cloner le projet** :
 ```bash
-git clone https://github.com/votre-nom/le-marronnier-cafe.git
-cd le-marronnier-cafe
+git clone https://github.com/Nada25248/gestion-cafe
+cd gestion-cafe
